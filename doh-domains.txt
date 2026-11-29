@@ -123,6 +123,7 @@ crypto.sx
 cube.neubsi.at
 cubedns.com
 cvt01.dnscry.pt
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.toairs.com
@@ -776,6 +777,7 @@ public-dns-a.dns.sb
 public-dns-b.dns.sb
 public.dns.iij.jp
 punono.duckdns.org
+puredns.org
 qlf-doh.inria.fr
 qual.cuprum.ru
 query.hdns.io

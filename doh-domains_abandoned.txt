@@ -32,6 +32,7 @@ adguard.kss.ovh
 adguard.lista.my.id
 adguard.marto.si
 adguard.mattiafenzi.uk
+adguard.meddy94.de
 adguard.mrmartian.co
 adguard.nielsvoorn.nl
 adguard.oms-ctr.ru
@@ -69,7 +70,6 @@ cloud.198.games
 console.carestyle.org
 cossxiu.ga
 cvt-ic-us-adns-001.clearviewtechnology.net
-cynntex.fun
 de.adhole.org
 de.teradns.org
 dfw01.dnscry.pt
@@ -357,7 +357,6 @@ pihole4.hoerli.net
 please.dontsteal.my.id
 pope.cnblw.me
 privacydns.go6lab.si
-puredns.org
 rdu01.dnscry.pt
 resolver-eu.lelux.fi
 resolver.noaddns.com
