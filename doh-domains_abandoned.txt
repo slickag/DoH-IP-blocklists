@@ -20,7 +20,6 @@ adguard-ironhide.ultima-thule.ru
 adguard-server.cf
 adguard.ambiya.net
 adguard.avdkishore.dev
-adguard.beliefanx.cn
 adguard.cloudmini.net
 adguard.dekonix.ru
 adguard.dessoi.cloud
@@ -237,7 +236,6 @@ doh.morizt.id
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
-doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.phdns1.lonet.org
