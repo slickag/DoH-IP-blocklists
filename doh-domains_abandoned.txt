@@ -29,6 +29,7 @@ adguard.k0rap.com
 adguard.konikoni428.com
 adguard.kss.ovh
 adguard.lista.my.id
+adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
 adguard.mrmartian.co
@@ -69,6 +70,7 @@ console.carestyle.org
 cossxiu.ga
 cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
+cynntex.fun
 de.adhole.org
 de.teradns.org
 dfw01.dnscry.pt
@@ -116,7 +118,6 @@ dns.edgy.network
 dns.ellichua.com
 dns.emeraldonion.org
 dns.emiliyan.com
-dns.enzonix.com
 dns.feldy.my.id
 dns.frank-ruan.com
 dns.hafidzradhival.my.id
