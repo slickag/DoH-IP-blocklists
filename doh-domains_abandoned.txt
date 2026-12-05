@@ -69,6 +69,7 @@ console.carestyle.org
 cossxiu.ga
 cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
+cynntex.fun
 de.adhole.org
 de.teradns.org
 dfw01.dnscry.pt
@@ -103,6 +104,7 @@ dns.chocolatezz.xyz
 dns.cloud88.com.au
 dns.cloudseriousshit.com
 dns.comeonjames.club
+dns.containerpi.com
 dns.cybershell.xyz
 dns.d96.info
 dns.dns-over-https.com
@@ -168,7 +170,6 @@ dns.rootlab.top
 dns.seiffert.me
 dns.sheggi.ch
 dns.shimul.me
-dns.simplylinux.ch
 dns.siry.de
 dns.sitdns.com
 dns.stvsk.ml
