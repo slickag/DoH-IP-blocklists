@@ -29,7 +29,6 @@ adguard.k0rap.com
 adguard.konikoni428.com
 adguard.kss.ovh
 adguard.lista.my.id
-adguard.londonwebnerd.cloud
 adguard.marto.si
 adguard.mattiafenzi.uk
 adguard.mrmartian.co
@@ -106,6 +105,7 @@ dns.cloud88.com.au
 dns.cloudseriousshit.com
 dns.comeonjames.club
 dns.cybershell.xyz
+dns.d365.in
 dns.d96.info
 dns.dns-over-https.com
 dns.dnsoverhttps.net
