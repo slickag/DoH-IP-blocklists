@@ -81,6 +81,7 @@ dns-nyc.aaflalo.me
 dns-ovh.panszelescik.pl
 dns-weblock.wevpn.com
 dns.0x55.net
+dns.23-4.cn
 dns.233py.com.cdn.cloudflare.net
 dns.240527.xyz
 dns.52306.org
@@ -171,6 +172,7 @@ dns.sheggi.ch
 dns.shimul.me
 dns.siry.de
 dns.sitdns.com
+dns.spil.co.id
 dns.stvsk.ml
 dns.thegoodsource.net
 dns.theres.one
