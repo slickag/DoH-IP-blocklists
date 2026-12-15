@@ -123,6 +123,7 @@ comss.ru
 crypto.sx
 cube.neubsi.at
 cvt01.dnscry.pt
+cynntex.fun
 d.adguard-dns.com
 d.apemlegit.my.id
 d.toairs.com
@@ -151,6 +152,7 @@ dns-secondary.cloudnx.cloud
 dns-tls.bitwiseshift.net
 dns-unfiltered.adguard.com
 dns.0ooo.icu
+dns.23-4.cn
 dns.233py.com
 dns.354688.xyz
 dns.4-the.win

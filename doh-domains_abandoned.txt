@@ -69,7 +69,6 @@ console.carestyle.org
 cossxiu.ga
 cubedns.com
 cvt-ic-us-adns-001.clearviewtechnology.net
-cynntex.fun
 de.adhole.org
 de.teradns.org
 dfw01.dnscry.pt
@@ -81,7 +80,6 @@ dns-nyc.aaflalo.me
 dns-ovh.panszelescik.pl
 dns-weblock.wevpn.com
 dns.0x55.net
-dns.23-4.cn
 dns.233py.com.cdn.cloudflare.net
 dns.240527.xyz
 dns.52306.org
