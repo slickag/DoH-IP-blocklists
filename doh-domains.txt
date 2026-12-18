@@ -94,6 +94,7 @@ blackhole.myon.lu
 blitz-setup.ahadns.com
 block.abstergo.it
 blocker.thethorsens.org
+blockerads.multimediaconcept.fr
 blog.kimiblock.top
 bluemood.me
 bravedns.com
@@ -228,6 +229,7 @@ dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
+dns.dyn1.de
 dns.eddi.net
 dns.edison42.dev
 dns.elemental.software

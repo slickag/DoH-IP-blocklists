@@ -53,7 +53,6 @@ berd.moe
 bl.eq.md
 bld.sys-adm.in
 blitz.ahadns.com
-blockerads.multimediaconcept.fr
 bom01.dnscry.pt
 br.servers.legat.ml
 buc-m2.illmods.com
@@ -112,7 +111,6 @@ dns.dnsoverhttps.net
 dns.dnssilo.top
 dns.doh.my.id
 dns.dutchwhite.nl
-dns.dyn1.de
 dns.east.comss.one
 dns.edgy.network
 dns.ellichua.com
