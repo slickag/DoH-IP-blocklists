@@ -117,6 +117,7 @@ dns.ellichua.com
 dns.emeraldonion.org
 dns.emiliyan.com
 dns.feldy.my.id
+dns.foximao.cn
 dns.frank-ruan.com
 dns.hafidzradhival.my.id
 dns.hakutakucn.com
@@ -174,6 +175,7 @@ dns.spil.co.id
 dns.stvsk.ml
 dns.thegoodsource.net
 dns.theres.one
+dns.tracker.ink
 dns.truong.fi
 dns.vinokurov.tk
 dns.vishalk.com
