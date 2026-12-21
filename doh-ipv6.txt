@@ -15,14 +15,14 @@
 2001:19f0:b001:8fa:5400:3ff:fe8b:d05c   # ca-yyc.doh.sb
 2001:19f0:b002:537:5400:5ff:fe7b:226e   # dns.kusoneko.moe
 2001:19f0:b400:1d8c:5400:4ff:fe11:b15a  # helios.plan9-dns.com
-2001:1a88:10:ffff::1                    # dot.quickline.ch
-2001:1a88:10:ffff::2                    # dot.quickline.ch
+2001:1a88:10:ffff::1                    # doh.quickline.ch
+2001:1a88:10:ffff::2                    # doh.quickline.ch
 2001:1af8:4300:a011:2::1                # timmes.nl
 2001:1af8:4700:a118:8976::1             # dns.ginovs.nl
 2001:1c01:2d0c:7f00::1                  # ipoac.nl
 2001:300::5                             # public.dns.iij.jp
 2001:300::6                             # public.dns.iij.jp
-2001:418:8006::12                       # rgnet-iad.anycast.uncensoreddns.org
+2001:418:8006::12                       # rgnet-iad.anycast.censurfridns.dk
 2001:41d0:302:2200::180                 # doh.bortzmeyer.fr
 2001:41d0:305:2100::b5fa                # dns.spirio.fr
 2001:41d0:404:200::976                  # dns.kawa.tf
@@ -47,7 +47,7 @@
 2001:4ba0:cafe:745::19                  # dns.expert
 2001:4ca0:200:3:200:5efe:8d54:4502      # esel.stusta.mhn.de
 2001:4ca0:200:3:200:5efe:8d54:451d      # muli.stusta.mhn.de
-2001:558:fd00:ca::5                     # doh2.gslb2.xfinity.com
+2001:558:fd00:ca::5                     # doh.xfinity.com
 2001:558:fe21:6b:96:113:151:145         # dot.xfinity.com
 2001:578:3f::30                         # doh.cox.net
 2001:620:0:ff::2                        # dns.switch.ch
@@ -64,7 +64,7 @@
 2001:67c:21ec::53                       # dnscache.e-utp.net
 2001:67c:2268::100                      # doh.datahata.by
 2001:67c:2354:2::53                     # dns.njal.la
-2001:67c:28a4::                         # anycast.uncensoreddns.org
+2001:67c:28a4::                         # anycast.censurfridns.dk
 2001:67c:930::1                         # wikimedia-dns.org
 2001:67c:a8:1:91:217:86:4               # dns.tls-data.de
 2001:6a8:3c80::16                       # dns.belnet.be
@@ -72,8 +72,8 @@
 2001:6b0:89::32:32:32                   # resolver.sunet.se
 2001:780:250:100::beaf                  # dns.lars-lehmann.net
 2001:7b8:60a:1:213:136:13:36            # doh.kooman.org
-2001:878:0:e000:82:e1:f4:a6             # deic-lgb.anycast.uncensoreddns.org
-2001:878:0:e000:82:e2:a1:22             # deic-ore.anycast.censurfridns.dk
+2001:878:0:e000:82:e1:f4:a6             # deic-lgb.anycast.censurfridns.dk
+2001:878:0:e000:82:e2:a1:22             # deic-ore.anycast.uncensoreddns.org
 2001:8b0:24:24::24                      # dns-tls.bitwiseshift.net
 2001:8b0:836:900:978f:88ff:f46c:bd67    # dns.neilzone.co.uk
 2001:8b0::2022                          # dns.aa.net.uk
@@ -86,7 +86,7 @@
 2001:a18:1::29                          # dnspub.restena.lu
 2001:b000:168::1                        # dns.hinet.net
 2001:b000:168::2                        # dns.hinet.net
-2001:b011:d000:1b9a:211:32ff:fe79:26cd  # ihctw.synology.me
+2001:b011:d000:35d5:211:32ff:fe79:26cd  # ihctw.synology.me
 2001:bc8:255e:100::1                    # dns.novg.net
 2001:bc8:255e:200::1                    # dns.novg.net
 2001:bc8:710:1efa:dc00:ff:fe34:a339     # fr-dns1.bancuh.com
@@ -95,13 +95,13 @@
 2001:df1:7880:100::22c                  # dns.23-4.cn
 2001:df1:801:a022::c4:a                 # hkg01.dnscry.pt
 2001:e68:5040:a7da:d8e7:f548:508b:6346  # fwgw.orangepipc.mywire.org
-2003:180:2::4:0:53                      # dns.telekom.de
+2003:180:2:7000:0:4:0:53                # dns.telekom.de
 2003:180:2:b000:0:4:0:53                # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
 2400:3200::1                            # dns.alidns.com
 2400:3200:baba::1                       # dns.alidns.com
-2400:52e0:1a04::925:1                   # doh1.b-cdn.net
+2400:52e0:1a04::1310:1                  # doh2.b-cdn.net
 2400:6180:0:d0::5f73:4001               # doh.tiar.app
 2400:6180:0:d0::f7:1001                 # sg-dns1.bancuh.com
 2400:6180:100:d0::4e0:6001              # do.shimul.me
@@ -119,7 +119,7 @@
 2403:3a00:101:21:49:212:235:34          # v2.xx3210766.live
 2403:3a00:101:21:49:212:235:44          # dns.f97.xyz
 2403:3a00:107:29:133:167:212:21         # alleesph.online
-2403:3a00:107:29:133:167:212:22         # callies-online.site
+2403:3a00:107:29:133:167:212:22         # d2.shabi.icu
 2403:3a00:201:17:112:78:125:221         # himedns.com
 2403:3a00:201:1c:49:212:198:36          # adguard.kantinyoyok.xyz
 2403:3a00:201:1e:49:212:207:51          # adg.yybyy.wiki
@@ -161,7 +161,7 @@
 2600:1f28:60:800:ecfb:7000:18cc:392c    # dns.api.sandbox.globuscs.info
 2600:1f28:60:801:39cd:4843:7c00:1378    # dns.api.test.globuscs.info
 2600:1f28:60:801:7278:7e98:204a:c8a3    # dns.api.staging.globuscs.info
-2600:1f28:60:801:a97d:11a4:b41e:f3fc    # dns.api.preview.globus.org
+2600:1f28:60:801:7de0:69df:2d89:b622    # dns.api.preview.globus.org
 2600:1f28:60:801:ba19:ea25:9282:b05f    # dns.api.integration.globuscs.info
 2600:1f28:60:801:e6ec:3ba3:20bf:ec17    # dns.api.sandbox.globuscs.info
 2600:1f28:60:802:1274:5d3a:72a7:4225    # dns.api.test.globuscs.info
@@ -243,7 +243,7 @@
 2606:4700:3030::ac43:d1ad               # dns.silentlybren.com
 2606:4700:3030::ac43:de7e               # takhtakh.domyah.net
 2606:4700:3031::6815:10ad               # dns.rayanbab.com
-2606:4700:3031::6815:1823               # doh-sg.blahdns.com
+2606:4700:3031::6815:1823               # doh-de.blahdns.com
 2606:4700:3031::6815:1f3a               # dns-secondary.cloudnx.cloud
 2606:4700:3031::6815:37fa               # dns.hanahira.dev
 2606:4700:3031::6815:3e9e               # dns.silen.org
@@ -301,7 +301,7 @@
 2606:4700:3034::ac43:b69a               # dns.paesa.es
 2606:4700:3034::ac43:bc78               # comss.one
 2606:4700:3034::ac43:c181               # r1bnc.com
-2606:4700:3034::ac43:c394               # bravedns.com
+2606:4700:3034::ac43:c394               # basic.bravedns.com
 2606:4700:3034::ac43:c880               # sundalandia.pp.ua
 2606:4700:3035::6815:3cc6               # sundalandia.pp.ua
 2606:4700:3035::6815:4523               # dns.jstockley.com
@@ -315,7 +315,7 @@
 2606:4700:3035::ac43:bc3e               # ahadns.net
 2606:4700:3035::ac43:c15a               # dns.npsolution.it
 2606:4700:3035::ac43:cd76               # easyhandshake.com
-2606:4700:3035::ac43:d8bd               # doh-sg.blahdns.com
+2606:4700:3035::ac43:d8bd               # doh-de.blahdns.com
 2606:4700:3036::6815:196d               # doh.syshero.org
 2606:4700:3036::6815:210e               # commons.host
 2606:4700:3036::6815:590f               # dns.furrydns.de
@@ -374,8 +374,8 @@
 2607:9000:700:1030::a                   # phx01.dnscry.pt
 2607:b500:418:1600::1                   # agh.fltn.us
 2607:fdc0:5:9::24e                      # chromium.dns.nextdns.io
-2620:0:ccc::2                           # resolver1.ipv6-sandbox.opendns.com
-2620:0:ccd::2                           # resolver2.ipv6-sandbox.opendns.com
+2620:0:ccc::2                           # sandbox.opendns.com
+2620:0:ccd::2                           # sandbox.opendns.com
 2620:10a:80bb::10                       # private.canadianshield.cira.ca
 2620:10a:80bb::20                       # protected.canadianshield.cira.ca
 2620:10a:80bb::30                       # family.canadianshield.cira.ca
@@ -1470,8 +1470,8 @@
 2a02:26f7:c6:0:ace0:70c::               # mask-h2.icloud.com
 2a02:26f7:c6:0:ace0:70d::               # mask.icloud.com
 2a02:26f7:c6:0:ace0:70e::               # mask-h2.icloud.com
-2a02:4780:4a:60ca:aecd:aa9:6f8f:d65e    # blockerads.multimediaconcept.fr
-2a02:4780:4c:c0c0:2e8d:99bd:ba23:eef9   # blockerads.multimediaconcept.fr
+2a02:4780:4b:4b9e:11ef:d51f:42b1:d1d5   # blockerads.multimediaconcept.fr
+2a02:4780:4c:12fb:6803:24a0:3139:bf75   # blockerads.multimediaconcept.fr
 2a02:6b8:0:1::feed:a11                  # family.dot.dns.yandex.net
 2a02:6b8:0:1::feed:bad                  # secondary.safe.dns.yandex.ru
 2a02:6b8:0:1::feed:ff                   # common.dot.dns.yandex.net
@@ -1481,7 +1481,7 @@
 2a02:6b8::feed:ff                       # common.dot.dns.yandex.net
 2a02:6ca3:0:1::2                        # dns.levonet.sk
 2a02:6ca3:0:2::2                        # dns.levonet.sk
-2a02:6ea0:e237::1504:1                  # doh2.b-cdn.net
+2a02:6ea0:e237::1504:1                  # doh1.b-cdn.net
 2a02:8106:180:5500::1                   # 3dns.eu
 2a03:1ac0:5857:455d::1                  # adguard.onlyfriends.info
 2a03:4000:10:2a::                       # dns.karl.one
@@ -1547,7 +1547,7 @@
 2a09:8280:1::1:7432                     # max.rethinkdns.com
 2a09:8280:1::1:da1b                     # dns.dnswarden.com
 2a09:8280:1::a:791                      # fly.io
-2a09::                                  # dns.sb
+2a09::                                  # doh.sb
 2a09:cd46:f:429e::5                     # dub01.dnscry.pt
 2a0a:51c0::7fe                          # dns.lars-lehmann.net
 2a0a:51c4:8::150                        # dns.rbn.gr
@@ -1585,7 +1585,7 @@
 2a11:3::66                              # au-syd.doh.sb
 2a11:6c7:f07:6ec::2                     # dns.ningkelle.id
 2a11:8080::53                           # sg-sin.doh.sb
-2a11::                                  # dns.sb
+2a11::                                  # doh.sb
 2a12:9080:1:5b::a                       # blackhole.myon.lu
 2a12:a306:200::3                        # jp-nrt.doh.sb
 2a12:a306:200::4                        # jp-nrt.doh.sb
