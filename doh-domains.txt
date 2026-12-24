@@ -224,6 +224,7 @@ dns.dev-umbrellagov.com
 dns.dgea.fr
 dns.digitale-gesellschaft.ch
 dns.digitalsize.net
+dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
@@ -440,7 +441,6 @@ dns64.dns.google
 dns8.org
 dns9.quad9.net
 dnscache.e-utp.net
-dnsenc.com
 dnses.alekberg.net
 dnsforfamily.com
 dnsforge.de
@@ -686,6 +686,7 @@ lindung.pp.ua
 lion.dns.qwer.pw
 lion.yazilimatolye.com
 llk01.dnscry.pt
+local.sufly.top
 lon01.dnscry.pt
 mad01.dnscry.pt
 mail.data.haus

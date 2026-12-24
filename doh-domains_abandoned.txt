@@ -108,7 +108,6 @@ dns.d365.in
 dns.d96.info
 dns.daw.dev
 dns.dns-over-https.com
-dns.dnshome.de
 dns.dnsoverhttps.net
 dns.dnssilo.top
 dns.doh.my.id
@@ -202,6 +201,7 @@ dns2.dnscrypt.ca
 dns2.ipv6.dnscrypt.ca
 dns2.linzefeng.top
 dns4.imkvq.com
+dnsenc.com
 dnsnl-noads.alekberg.net
 dnsovertls.sinodun.com
 dnsovertls1.sinodun.com
@@ -318,7 +318,6 @@ korzhov.dev
 kracon.anycast.censurfridns.dk
 kswro.web.id
 la.ray0512.win
-local.sufly.top
 lon-dns.bitdefender.net
 lux1.nixnet.xyz
 lv1.nixnet.xyz
