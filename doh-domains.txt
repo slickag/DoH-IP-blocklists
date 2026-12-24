@@ -224,7 +224,6 @@ dns.dev-umbrellagov.com
 dns.dgea.fr
 dns.digitale-gesellschaft.ch
 dns.digitalsize.net
-dns.dnshome.de
 dns.dnswarden.com
 dns.doh.best
 dns.dotnet.win
