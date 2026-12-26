@@ -243,7 +243,6 @@ dns.filipccz.eu
 dns.flatuslifir.is
 dns.flwagners.com
 dns.flymc.cc
-dns.foximao.cn
 dns.freyja.pw
 dns.froth.zone
 dns.fullaccesstointernet.jp.eu.org
@@ -388,7 +387,6 @@ dns.tesem.dog
 dns.thebuckners.org
 dns.therifleman.name
 dns.tls-data.de
-dns.tracker.ink
 dns.trust404.win
 dns.tryk.app
 dns.tuna.tsinghua.edu.cn
