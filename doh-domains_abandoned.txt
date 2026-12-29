@@ -39,6 +39,7 @@ adguard.oms-ctr.ru
 adguard.sparshbajaj.me
 adguard.sscw.win
 adguard.wirimij.nl
+adguard1.jsanagustin.net
 adguardh.ga
 ag.hostme.co.il
 aihe.app
@@ -109,6 +110,7 @@ dns.cybershell.xyz
 dns.d365.in
 dns.d96.info
 dns.daw.dev
+dns.decloudus.com
 dns.dns-over-https.com
 dns.dnsoverhttps.net
 dns.dnssilo.top
@@ -413,4 +415,3 @@ ychen.cf
 ychen.ga
 ychen.gq
 zero.dns0.eu
-zougloub.eu

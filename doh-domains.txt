@@ -50,7 +50,6 @@ adguard.shutgaming.net
 adguard.shuting.idv.tw
 adguard.twotigers.xyz
 adguard.zachitect.com
-adguard1.jsanagustin.net
 adguard1.leadmon.net
 adguardhome.atakorah.com
 adl.adfilter.net
@@ -909,5 +908,6 @@ yovbak.com
 yul01.dnscry.pt
 yunyun.is.my.waifu.cz
 zal01.dnscry.pt
+zougloub.eu
 zrh1-ns01.monzoon.net
 zxcvb.pp.ua
